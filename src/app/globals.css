@@ -1,26 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
 @import "tailwindcss";
 
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --font-display: 'Sora', sans-serif;
+  --font-body: 'Inter', sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* ============================= */
+/* === THEME VARIABLES === */
+/* ============================= */
+
+:root {
+  /* Brand Colors */
+  --color-primary: #FCCB16;
+  --color-secondary: #10172A;
+
+  /* Default Site Colors */
+  --color-background: #ffffff;
+  --color-foreground: #10172A;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ============================= */
+/* === BODY STYLES === */
+/* ============================= */
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ============================= */
+/* === COLOR SYSTEM === */
+/* ============================= */
+
+@layer components {
+  /* Text Colors */
+  .text-primary {
+    color: var(--color-primary);
+  }
+
+  .text-secondary {
+    color: var(--color-secondary);
+  }
+
+  .text-foreground {
+    color: var(--color-foreground);
+  }
+
+  /* Background Colors */
+  .bg-primary {
+    background-color: var(--color-primary);
+  }
+
+  .bg-secondary {
+    background-color: var(--color-secondary);
+  }
+
+  .bg-background {
+    background-color: var(--color-background);
+  }
+
+  /* Border Colors */
+  .border-primary {
+    border-color: var(--color-primary);
+  }
+
+  .border-secondary {
+    border-color: var(--color-secondary);
+  }
+
+  /* Optional Hover Colors */
+  .hover-primary:hover {
+    color: var(--color-primary);
+  }
+
+  .hover-bg-primary:hover {
+    background-color: var(--color-primary);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* ============================= */
+/* === SMOOTH TRANSITIONS === */
+/* ============================= */
+
+.text-primary,
+.text-secondary,
+.text-foreground {
+  transition: color 0.3s ease;
+}
+
+.bg-primary,
+.bg-secondary,
+.bg-background {
+  transition: background-color 0.3s ease;
 }
