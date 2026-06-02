@@ -35,7 +35,7 @@ export default function LogoMarquee() {
         <div className="relative overflow-hidden w-full">
 
 
-            <p className="text-center text-xl text-[#131929] font-medium uppercase tracking-widest mb-10">
+            <p className="text-center text-xl text-[#131929] font-bold uppercase tracking-widest mb-10">
                 Loved by clinics & fitness businesses
             </p>
 

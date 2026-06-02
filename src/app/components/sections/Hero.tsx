@@ -266,7 +266,7 @@ export default function Hero() {
                     className="inline-flex items-center gap-2 bg-[#F5C200]/12 border border-[#F5C200]/30 px-4 py-1.5 rounded-full mb-8"
                 >
                     <span className="w-1.5 h-1.5 rounded-full bg-[#F5C200] animate-pulse" />
-                    <span className="text-[13px] font-semibold text-[#131929]">
+                    <span className="text-sm font-semibold text-[#131929]">
                         Web Agency for Clinics & Fitness
                     </span>
                 </motion.div>
@@ -276,7 +276,7 @@ export default function Hero() {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.1, duration: 0.6 }}
-                    className="text-[48px] md:text-[64px] lg:text-[72px] font-bold text-[#131929] leading-[1.08] tracking-[-0.02em] mb-6"
+                    className="text-4xl md:text-6xl lg:text-7xl font-bold text-[#131929] leading-[1.08] tracking-[-0.02em] mb-6"
                 >
                     Websites that help
                     clinics &  fitness
@@ -295,7 +295,7 @@ export default function Hero() {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.2, duration: 0.6 }}
-                    className="text-[17px] md:text-[19px] text-[#131929]/50 leading-relaxed mb-10 max-w-3xl"
+                    className="text-sm md:text-lg text-[#131929]/50 leading-relaxed mb-10 max-w-3xl"
                 >
                     I help clinics and fitness brands get more bookings through modern
                     websites, redesigns, and online booking systems.

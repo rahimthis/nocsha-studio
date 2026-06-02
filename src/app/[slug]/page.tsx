@@ -2,7 +2,7 @@
 
 import { notFound } from "next/navigation";
 import { getProjectBySlug } from "@/data/projects";
-import ProjectDetailClient from "@/components/sections/ProjectDetailClient";
+import ProjectDetailClient from "@/app/components/sections/ProjectDetailClient";
 
 export default async function Page({
   params,

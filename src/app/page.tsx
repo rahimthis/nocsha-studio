@@ -1,13 +1,13 @@
-import Hero from "@/components/sections/Hero";
-import Services from "@/components/sections/Services";
-import TrustBar from "@/components/sections/TrustBar";
+import Hero from "@/app/components/sections/Hero";
+import Services from "@/app/components/sections/Services";
+import TrustBar from "@/app/components/sections/TrustBar";
 // import Services from "@/components/sections/Services";
-import Portfolio from "@/components/sections/Portfolio";
-import WhyMe from "@/components/sections/WhyMe";
-import Process from "@/components/sections/Process";
-import Testimonials from "@/components/sections/Testimonials";
-import FAQ from "@/components/sections/FAQ";
-import Contact from "@/components/sections/Contact";
+import Portfolio from "@/app/components/sections/Portfolio";
+import WhyMe from "@/app/components/sections/WhyMe";
+import Process from "@/app/components/sections/Process";
+import Testimonials from "@/app/components/sections/Testimonials";
+import FAQ from "@/app/components/sections/FAQ";
+import Contact from "@/app/components/sections/Contact";
 
 export default function Home() {
   return (

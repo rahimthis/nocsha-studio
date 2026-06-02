@@ -22,11 +22,11 @@ const budgets = [
   "Not sure yet",
 ];
 
-const trustPoints = [
-  "Free consultation — no commitment",
-  "Reply within 24 hours",
-  "Transparent pricing, no hidden fees",
-];
+// const trustPoints = [
+//   "Free consultation — no commitment",
+//   "Reply within 24 hours",
+//   "Transparent pricing, no hidden fees",
+// ];
 
 export default function Contact() {
   const [form, setForm] = useState({
@@ -76,7 +76,7 @@ export default function Contact() {
       />
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[200px] bg-[#F5C200] opacity-[0.06] blur-[100px] rounded-full pointer-events-none" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-10">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-0">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 xl:gap-24 items-start">
 
           {/* ── LEFT ── */}
@@ -85,31 +85,31 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="flex flex-col"
+            className="flex flex-col justify-between h-full"
           >
-            {/* Badge */}
-            <div className="inline-flex items-center gap-2 bg-[#F5C200]/12 border border-[#F5C200]/30 px-4 py-1.5 rounded-full mb-7 self-start">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#F5C200] animate-pulse" />
-              <span className="text-[13px] font-semibold text-[#131929]">Let's Work Together</span>
-            </div>
+            <div>
+              {/* Badge */}
+              <div className="inline-flex items-center gap-2 bg-[#F5C200]/12 border border-[#F5C200]/30 px-4 py-1.5 rounded-full mb-7 self-start">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#F5C200] animate-pulse" />
+                <span className="text-[13px] font-semibold text-[#131929]">Let's Work Together</span>
+              </div>
 
-            {/* Headline */}
-            <h2 className="text-[38px] md:text-[50px] font-bold text-[#131929] leading-[1.08] tracking-tight mb-5">
-              Have a project
-              <br />
-              idea in mind?
-              <br />
-              <span className="text-[#F5C200]">Let's get started.</span>
-            </h2>
+              {/* Headline */}
+              <h2 className="text-[38px] md:text-[50px] font-bold text-[#131929] leading-[1.08] tracking-tight mb-5">
+                Have a project
 
-            <p className="text-[16px] text-[#131929]/50 leading-relaxed mb-10 max-w-sm">
-              Fill out the form and I'll get back to you within 24 hours. We'll
-              schedule a quick call, discuss your goals, and I'll send you a
-              clear proposal.
-            </p>
+                idea in mind?
+                {" "}
+                <span className="text-[#F5C200]">Let's get started.</span>
+              </h2>
 
-            {/* Trust points */}
-            <div className="space-y-3 mb-12">
+              <p className="text-sm text-[#131929]/50 leading-relaxed mb-10 max-w-xl">
+                Fill out the form and I'll get back to you within 24 hours. We'll
+                schedule a quick call, discuss your goals, and I'll send you a
+                clear proposal.
+              </p>
+
+              {/* <div className="space-y-3 mb-12">
               {trustPoints.map((point, i) => (
                 <div key={i} className="flex items-center gap-3">
                   <div className="w-5 h-5 rounded-full bg-[#F5C200]/15 border border-[#F5C200]/30 flex items-center justify-center shrink-0">
@@ -118,26 +118,28 @@ export default function Contact() {
                   <span className="text-[14px] text-[#131929]/65 font-medium">{point}</span>
                 </div>
               ))}
+            </div> */}
+
             </div>
 
             {/* Founder card */}
-            <div className="flex items-center gap-5 p-5 bg-[#F8F9FB] border border-[#131929]/07 rounded-2xl">
-              <div className="w-20 h-20 rounded-2xl overflow-hidden shrink-0 border border-[#131929]/08">
+            <div className="">
+              <div className="w-50 h-50 bg-gray-200  overflow-hidden shrink-0">
                 <Image
-                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=160&h=160&fit=crop&crop=face"
+                  src="https://res.cloudinary.com/dvpxgx5gr/image/upload/v1780376187/main_image_nfeqxw.png"
                   alt="Abdur Rahim"
                   width={80}
                   height={80}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-[center_20%] hover:scale-105 transition-transform duration-300"
                   unoptimized
                 />
               </div>
-              <div>
-                <p className="text-[16px] font-bold text-[#131929]">Abdur Rahim</p>
-                <p className="text-[13px] text-[#131929]/45 font-medium mt-0.5">
+              <div className="mt-4">
+                <p className="text-xl font-bold text-[#131929]">Abdur Rahim</p>
+                <p className="text-sm text-[#131929]/45 font-medium mt-0.5">
                   Co-Founder & Full Stack Web Developer
                 </p>
-                <div className="flex items-center gap-3 mt-3">
+                {/* <div className="flex items-center gap-3 mt-3">
                   <a
                     href="mailto:hello@nochsa.studio"
                     className="flex items-center gap-1.5 text-[12px] font-semibold text-[#131929]/50 hover:text-[#F5C200] transition-colors duration-200"
@@ -145,13 +147,13 @@ export default function Contact() {
                     <Mail className="w-3.5 h-3.5" />
                     hello@nocsha.studio
                   </a>
-                </div>
+                </div> */}
               </div>
             </div>
 
             {/* WhatsApp direct */}
-            <a
-              href="https://wa.me/+8801827251661"
+            {/* <a
+              href="https://wa.me/+8801827251661?text=Hi%20Nocsha%20Studio!%20I%20have%20a%20project%20enquiry."
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-2.5 mt-5 text-[14px] font-semibold text-[#131929]/45 hover:text-[#131929] transition-colors duration-200"
@@ -159,7 +161,7 @@ export default function Contact() {
               <MessageCircle className="w-4 h-4 text-green-500" />
               Not into forms? Chat on WhatsApp directly
               <span className="group-hover:translate-x-1 transition-transform duration-200">→</span>
-            </a>
+            </a> */}
           </motion.div>
 
           {/* ── RIGHT — Form ── */}

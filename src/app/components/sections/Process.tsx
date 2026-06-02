@@ -62,7 +62,7 @@ export default function Process() {
   return (
     <section id="process" className="relative bg-white py-24 lg:py-32 overflow-hidden">
 
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+      <div className="max-w-7xl mx-auto px-6 lg:px-0">
 
         {/* ── Header ── */}
         <div className="text-center mb-16">

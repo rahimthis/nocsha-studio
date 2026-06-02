@@ -218,7 +218,7 @@ export default function TestimonialSection() {
         }}
       />
 
-      <div className="relative mx-auto max-w-[1280px] px-6">
+      <div className="relative mx-auto max-w-7xl px-6 lg:px-0">
 
         {/* Header */}
         <div className="mb-16">
