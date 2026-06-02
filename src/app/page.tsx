@@ -9,6 +9,15 @@ import Testimonials from "@/app/components/sections/Testimonials";
 import FAQ from "@/app/components/sections/FAQ";
 import Contact from "@/app/components/sections/Contact";
 
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: "Nocsha Studio",
+  url: "https://noscha-studio.vercel.app",
+  description:
+    "Healthcare and fitness website design agency.",
+};
+
 export default function Home() {
   return (
     <main>
@@ -20,7 +29,14 @@ export default function Home() {
       <Process />
       <Testimonials />
       <FAQ />
-      <Contact /> 
+      <Contact />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(schema),
+        }}
+      />
     </main>
   );
 }
