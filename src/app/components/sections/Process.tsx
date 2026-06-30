@@ -4,6 +4,8 @@ import { motion } from "framer-motion";
 import { Calendar, Layers, Code, Rocket } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import Button from "../ui/Button";
+
 
 const steps = [
   {
@@ -62,9 +64,9 @@ export default function Process() {
   return (
     <section id="process" className="relative bg-white py-24 lg:py-32 overflow-hidden">
 
-      <div className="max-w-7xl mx-auto px-6 lg:px-0">
+      <div className="max-w-7xl mx-auto px-4 lg:px-3">
 
-        {/* ── Header ── */}
+         {/* ── Header ── */}
         <div className="text-center mb-16">
           <motion.div
             initial={{ opacity: 0, y: 10 }}
@@ -73,7 +75,7 @@ export default function Process() {
             className="inline-flex items-center gap-2 bg-[#F5C200]/12 border border-[#F5C200]/30 px-4 py-1.5 rounded-full mb-5"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-[#F5C200] animate-pulse" />
-            <span className="text-[13px] font-semibold text-[#131929]">
+            <span className="text-sm font-semibold text-[#131929]">
               Our Process
             </span>
           </motion.div>
@@ -83,12 +85,11 @@ export default function Process() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1, duration: 0.5 }}
-            className="text-[38px] md:text-[56px] font-bold text-[#131929] leading-[1.08] tracking-tight"
+            className="text-5xl lg:text-6xl font-bold text-[#131929] leading-[1.08] tracking-tight"
           >
-            A clear,{" "}
-            <span className="text-[#F5C200]">simple</span>
-            <br />
-            project workflow
+           From Strategy{" "} <br className="block md:hidden" />
+            <span className="text-[#F5C200]">To Launch</span>
+          
           </motion.h2>
         </div>
 
@@ -159,28 +160,28 @@ export default function Process() {
           className="bg-[#131929] rounded-3xl px-8 py-7 flex flex-col sm:flex-row items-center justify-between gap-6"
         >
           {/* Left — avatars + text */}
-          <div className="flex items-center gap-4">
+          <div className="flex flex-col md:flex-row items-center gap-4 ">
             <div className="flex -space-x-2.5">
               {avatars.map((src, i) => (
                 <Image
                   key={i}
                   src={src}
                   alt="Client"
-                  width={36}
-                  height={36}
+                  width={50}
+                  height={50}
                   unoptimized
-                  className="w-9 h-9 rounded-full border-2 border-[#131929] object-cover"
+                  className="w-12 h-12 rounded-full border-2 border-[#131929] object-cover"
                 />
               ))}
             </div>
-            <p className="text-[15px] text-white font-medium">
+            <p className="text-[15px] text-white text-center md:text-left font-medium ml-5 md:ml-0">
               Join clinics & fitness brands that{" "}
               <span className="font-bold text-[#F5C200]">Prioritise Growth</span>
             </p>
           </div>
 
           {/* Right — CTA */}
-          <Link
+          {/* <Link
             href="#contact"
             className="group/btn relative inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#F5C200] text-[#131929] text-[14px] font-bold overflow-hidden transition-all duration-200 hover:scale-[1.03] active:scale-[0.97] shrink-0"
           >
@@ -192,7 +193,8 @@ export default function Process() {
             >
               <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
-          </Link>
+          </Link> */}
+          <Button href="#portfolio" label="Book Strategy Call" variant="secondary" />
         </motion.div>
 
       </div>

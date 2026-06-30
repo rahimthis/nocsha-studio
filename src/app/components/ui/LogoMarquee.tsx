@@ -3,23 +3,24 @@
 import { useEffect, useRef, useState } from "react";
 import { trustLogos } from "./BrandLogs";
 
-// replace with your trustLogos import
-// import { trustLogos } from "../ui/BrandLogs";
-
 export default function LogoMarquee() {
     const [offset, setOffset] = useState(0);
-    const [transition, setTransition] = useState(true);
-    const itemWidth = 200; // px per logo item
     const total = trustLogos.length;
-    const speed = 30; // ms per frame tick
 
     const offsetRef = useRef(0);
     const rafRef = useRef<number | null>(null);
+    const containerRef = useRef<HTMLDivElement>(null);
+    const trackWidthRef = useRef(0);
 
     useEffect(() => {
+        // measure actual rendered width of ONE set of logos (not hardcoded px)
+        if (containerRef.current) {
+            trackWidthRef.current = containerRef.current.scrollWidth / 3; // we render 3 copies
+        }
+
         const tick = () => {
-            offsetRef.current += 0.5; // scroll speed — increase for faster
-            if (offsetRef.current >= itemWidth * total) {
+            offsetRef.current += 0.5;
+            if (offsetRef.current >= trackWidthRef.current) {
                 offsetRef.current = 0;
             }
             setOffset(offsetRef.current);
@@ -32,24 +33,21 @@ export default function LogoMarquee() {
     const extended = [...trustLogos, ...trustLogos, ...trustLogos];
 
     return (
-        <div className="relative overflow-hidden w-full">
-
-
-            <p className="text-center text-xl text-[#131929] font-bold uppercase tracking-widest mb-10">
-                Loved by clinics & fitness businesses
-            </p>
-
-
+        <div className="relative overflow-hidden w-full max-w-full mx-auto">
             {/* Left fade */}
-            <div className="absolute left-0 bottom-0 h-10 w-24 z-10 pointer-events-none"
-                style={{ background: "linear-gradient(to right, #FEFAEA 0%, rgba(255,255,255,0) 100%)", }} />
-
+            <div
+                className="absolute left-0 top-0 bottom-0 w-12 sm:w-24 z-10 pointer-events-none"
+                style={{ background: "linear-gradient(to right, #FEFAEA 0%, rgba(255,255,255,0) 100%)" }}
+            />
             {/* Right fade */}
-            <div className="absolute right-0 bottom-0 h-10 w-24 z-10 pointer-events-none"
-                style={{ background: "linear-gradient(to left, #ffffff 0%, rgba(255,255,255,0) 100%)", }} />
+            <div
+                className="absolute right-0 top-0 bottom-0 w-12 sm:w-24 z-10 pointer-events-none"
+                style={{ background: "linear-gradient(to left, #ffffff 0%, rgba(255,255,255,0) 100%)" }}
+            />
 
             <div
-                className="flex items-center"
+                ref={containerRef}
+                className="flex items-center w-max"
                 style={{
                     transform: `translateX(-${offset}px)`,
                     willChange: "transform",
@@ -58,13 +56,14 @@ export default function LogoMarquee() {
                 {extended.map((logo, i) => (
                     <div
                         key={i}
-                        style={{ minWidth: `${itemWidth}px` }}
-                        className="flex items-center gap-3 text-[#131929]/25 hover:text-[#131929]/50 transition-colors cursor-default px-6"
+                        className="flex items-center gap-2 sm:gap-3 text-[#131929]/25 hover:text-[#131929]/50 transition-colors cursor-default px-4 sm:px-6 shrink-0"
                     >
-                        <span className="[&>svg]:h-8 [&>svg]:w-auto">
+                        <span className="[&>svg]:h-6 sm:[&>svg]:h-8 [&>svg]:w-auto">
                             {logo.svg}
                         </span>
-                        <span className="text-[20px] font-semibold whitespace-nowrap">{logo.name}</span>
+                        <span className="text-base sm:text-[20px] font-semibold whitespace-nowrap">
+                            {logo.name}
+                        </span>
                     </div>
                 ))}
             </div>

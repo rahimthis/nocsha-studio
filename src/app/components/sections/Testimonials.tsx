@@ -218,30 +218,32 @@ export default function TestimonialSection() {
         }}
       />
 
-      <div className="relative mx-auto max-w-7xl px-6 lg:px-0">
+      <div className="relative mx-auto max-w-7xl px-6 lg:px-3">
 
         {/* Header */}
         <div className="mb-16">
-          <motion.span
+          <motion.div
             initial={{ opacity: 0, x: -14 }}
             animate={visible ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.45 }}
-            className="mb-4 inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-400"
+            className="mb-4 inline-flex items-center gap-2 bg-[#F5C200]/12 border border-[#F5C200]/30 px-4 py-1.5 rounded-full"
           >
-            <span className="h-px w-8 bg-zinc-300" />
-            Client Stories
-          </motion.span>
+            <span className="w-1.5 h-1.5 rounded-full bg-[#F5C200] animate-pulse" />
+            <span className="text-sm font-semibold text-[#131929]">
+              Client Stories
+            </span>
+          </motion.div>
 
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <motion.h2
               initial={{ opacity: 0, y: 24 }}
               animate={visible ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.65, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-              className="text-[clamp(2rem,4.5vw,3.25rem)] font-extrabold leading-[1.08] tracking-[-0.035em] text-zinc-900"
+              className="text-5xl lg:text-6xl font-bold leading-[1.08] tracking-[-0.035em] text-[#131929]"
             >
               What our clients
               <br />
-              <span className="text-zinc-400">actually say</span>
+              <span className="text-[#F5C200]">actually say</span>
             </motion.h2>
 
             {/* Controls */}
@@ -251,15 +253,15 @@ export default function TestimonialSection() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="flex items-center gap-3"
             >
-              <span className="mr-2 text-sm tabular-nums text-zinc-400">
-                <span className="font-semibold text-zinc-700">{String(index + 1).padStart(2, "0")}</span>
+              <span className="mr-2 text-sm tabular-nums text-[#131929]/40">
+                <span className="font-semibold text-[#131929]">{String(index + 1).padStart(2, "0")}</span>
                 {" / "}
                 {String(total).padStart(2, "0")}
               </span>
 
               <button
                 onClick={() => go(-1)}
-                className="group flex h-11 w-11 items-center justify-center rounded-full border border-zinc-200 bg-white text-zinc-500 shadow-sm transition-all duration-200 hover:border-zinc-300 hover:bg-zinc-50 hover:text-zinc-900"
+                className="group flex h-11 w-11 items-center justify-center rounded-full border border-[#131929]/15 bg-white text-[#131929]/50 shadow-sm transition-all duration-200 hover:border-[#F5C200]/60 hover:bg-[#F5C200]/8 hover:text-[#131929]"
                 aria-label="Previous testimonial"
               >
                 <ChevronLeft size={18} className="transition-transform duration-200 group-hover:-translate-x-0.5" />
@@ -267,7 +269,7 @@ export default function TestimonialSection() {
 
               <button
                 onClick={() => go(1)}
-                className="group flex h-11 w-11 items-center justify-center rounded-full border border-zinc-200 bg-white text-zinc-500 shadow-sm transition-all duration-200 hover:border-zinc-300 hover:bg-zinc-50 hover:text-zinc-900"
+                className="group flex h-11 w-11 items-center justify-center rounded-full border border-[#131929]/15 bg-white text-[#131929]/50 shadow-sm transition-all duration-200 hover:border-[#F5C200]/60 hover:bg-[#F5C200]/8 hover:text-[#131929]"
                 aria-label="Next testimonial"
               >
                 <ChevronRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
@@ -275,7 +277,6 @@ export default function TestimonialSection() {
             </motion.div>
           </div>
         </div>
-
         {/* Main card */}
         <motion.div
           initial={{ opacity: 0, y: 32 }}

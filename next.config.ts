@@ -1,5 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // allowedDevOrigins: ["172.16.232.168"],
+   allowedDevOrigins: ['192.168.0.108'],
+
   images: {
     remotePatterns: [
       {

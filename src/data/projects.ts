@@ -35,247 +35,154 @@ export const projects: Project[] = [
   {
     id: "1",
     slug: "physio-clinic",
-    title: "PhysioCore Clinic",
+    title: "FlexCare – Clinic Booking & Management System",
     tagline:
-      "A calming, trust-first web presence for a physiotherapy practice that converts visitors into booked appointments.",
+      "A trust-first web platform for a physiotherapy practice that turned an outdated site into a 24/7 appointment engine.",
     category: "Healthcare & Wellness",
-    tags: ["UI/UX Design", "SEO", "Full Stack Development", "Booking Integration"],
+    tags: ["UI/UX Design", "Full Stack Development", "Booking Integration", "Local SEO"],
     coverImage: "https://res.cloudinary.com/dvpxgx5gr/image/upload/v1780148349/flex-care_fcr177.jpg",
     accentColor: "#3B82F6",
     accentClass: "text-blue-400",
     accentBgClass: "bg-blue-500/10",
     accentBorderClass: "border-blue-500/20",
-    year: "2024",
+    year: "2026",
     problem:
-      "PhysioCore was relying on word-of-mouth alone. Their old site was outdated, hard to navigate on mobile, and offered no way to book online — costing them an estimated 30+ appointments per month.",
+      "FlexCare had a loyal patient base but an invisible online presence. Their old site offered no way to book online, loaded poorly on mobile, and ranked nowhere on Google — meaning new patients went straight to competitors who were easier to find and easier to book.",
     solution:
-      "We designed a calming, clinical-yet-warm website with a streamlined online booking flow, service pages optimised for local SEO, and trust signals (certifications, patient reviews) placed at every decision point.",
+      "We rebuilt FlexCare from the ground up with a calm, clinical aesthetic that communicates professionalism and care. We integrated a real-time booking system, built service pages optimised for local search, and placed patient trust signals — certifications, reviews, team profiles — at every decision point in the user journey.",
     features: [
       {
-        title: "Online Booking System",
+        title: "Real-Time Online Booking",
         description:
-          "Real-time appointment scheduling integrated directly into the site, reducing phone-tag and no-shows.",
+          "Patients can browse availability and confirm appointments in under 2 minutes — no phone calls, no waiting. Integrated directly into the site with automated email confirmations.",
       },
       {
-        title: "Service Detail Pages",
+        title: "Treatment-Specific Service Pages",
         description:
-          "Dedicated pages for each treatment (sports injury, post-surgery rehab, chronic pain) with FAQ sections that rank on Google.",
+          "Dedicated pages for sports injury, post-surgery rehabilitation, and chronic pain — each with structured FAQs and keyword-optimised content that ranks on Google.",
       },
       {
-        title: "Mobile-First Design",
+        title: "Mobile-First Patient Journey",
         description:
-          "Over 70% of patients search on mobile. Every interaction was designed thumb-first for frictionless booking.",
+          "Over 70% of patients search for healthcare on mobile. Every screen was designed thumb-first, ensuring a frictionless booking experience on any device.",
       },
       {
         title: "Local SEO Foundation",
         description:
-          "Schema markup, Google Business integration, and optimised meta-data to dominate local search results.",
+          "Schema markup, Google Business integration, and meta-data optimisation to ensure FlexCare appears when patients search for physiotherapy in their area.",
       },
     ],
     results: [
-      { metric: "3×", label: "More online bookings in 60 days" },
-      { metric: "#1", label: "Local Google ranking for key terms" },
-      { metric: "68%", label: "Reduction in phone enquiries" },
-      { metric: "4.9★", label: "Average review score displayed" },
+      { metric: "3×", label: "More online bookings within 60 days" },
+      { metric: "#1", label: "Local Google ranking for core search terms" },
+      { metric: "68%", label: "Reduction in incoming phone enquiries" },
+      { metric: "4.9★", label: "Patient review score showcased on-site" },
     ],
-    services: ["UI/UX Design", "Next.js Development", "Local SEO", "Booking Integration"],
-    liveUrl: "#",
+    services: ["UI/UX Design", "Next.js Development", "Booking System Integration", "Local SEO"],
+    liveUrl: "https://flex-care.vercel.app/",
   },
   {
     id: "2",
     slug: "gym-website",
-    title: "IronHouse Fitness & Gym",
+    title: "Fitora – Gym Landing Page & Membership System",
     tagline:
-      "High-energy digital experience for a modern gym that sells memberships, PT sessions, and class passes online.",
+      "A bold, high-energy digital platform for a modern gym that sells memberships, PT sessions, and class passes — entirely online.",
     category: "Fitness & Sport",
-    tags: ["Branding", "Web Design", "E-commerce"],
-    coverImage: "/images/projects/gym-website/cover.jpg",
+    tags: ["Branding", "UI/UX Design", "Full Stack Development", "E-commerce"],
+    coverImage: "https://res.cloudinary.com/dvpxgx5gr/image/upload/v1781708419/Macbook_Mockup_03_yllngf.png",
     accentColor: "#F97316",
     accentClass: "text-orange-400",
     accentBgClass: "bg-orange-500/10",
     accentBorderClass: "border-orange-500/20",
     year: "2024",
     problem:
-      "IronHouse had incredible facilities but a forgettable online presence. Potential members couldn't find class timetables, membership pricing was buried, and there was zero way to purchase online.",
+      "Fitora had premium facilities and strong word-of-mouth — but their website was losing them business every day. Membership pricing was buried, the class timetable was nowhere to be found, and there was no way to sign up or pay online. Potential members were landing on the site and leaving without converting.",
     solution:
-      "We built a bold, high-energy site with a full membership purchase flow, interactive class timetable, trainer profiles, and transformation gallery — turning the website into their best-performing sales channel.",
+      "We designed a high-energy, conversion-focused website that matches the ambition of the brand. Members can now browse plans, purchase memberships, book PT sessions, and check the live class timetable — all without leaving the site. The result: their website became their highest-performing sales channel within weeks of launch.",
     features: [
       {
-        title: "Membership Purchase Flow",
+        title: "Online Membership Purchase Flow",
         description:
-          "Choose plan → pay online → get instant access details. Zero friction, zero phone calls required.",
+          "Browse plan, pay securely, receive instant access details. A fully self-serve membership journey that removes the need for front-desk involvement.",
       },
       {
-        title: "Live Class Timetable",
+        title: "Live & Filterable Class Timetable",
         description:
-          "Filterable, bookable class schedule synced with their management software so it's always up to date.",
+          "A bookable class schedule that syncs with Fitora's management software in real time — always accurate, always up to date.",
       },
       {
-        title: "Trainer Profiles",
+        title: "Personal Trainer Profiles",
         description:
-          "Each PT gets their own profile page with specialisms, availability, and a direct booking link.",
+          "Each PT gets a dedicated profile page showcasing their specialisms, availability, and a direct session booking link — driving PT revenue without extra admin.",
       },
       {
         title: "Transformation Gallery",
         description:
-          "Social-proof before/after gallery with optional member submissions to keep content fresh.",
+          "A social-proof gallery featuring member results, with optional submission flow to keep the content growing organically.",
       },
     ],
     results: [
-      { metric: "£12k", label: "Memberships sold in first month online" },
-      { metric: "5×", label: "Increase in PT bookings" },
-      { metric: "40%", label: "Drop in front-desk admin time" },
-      { metric: "2.1s", label: "Average page load speed" },
+      { metric: "£12k", label: "Memberships sold in the first month online" },
+      { metric: "5×", label: "Increase in personal training bookings" },
+      { metric: "40%", label: "Reduction in front-desk admin time" },
+      { metric: "2.1s", label: "Average page load speed across devices" },
     ],
-    services: ["Brand Identity", "UI/UX Design", "Next.js + Stripe", "Timetable Integration"],
-    liveUrl: "#",
+    services: ["Brand Identity", "UI/UX Design", "Next.js + Stripe Integration", "Timetable System"],
+    liveUrl: "https://fitora-nu.vercel.app/",
   },
   {
     id: "3",
     slug: "dental-clinic",
-    title: "BrightSmile Dental Clinic",
+    title: "BrightSmile – High-Converting Dental Clinic Website",
     tagline:
-      "A professional, anxiety-reducing website that makes dental care feel approachable and bookings effortless.",
+      "A clean, patient-focused website for a dental practice that builds confidence before a patient ever walks through the door.",
     category: "Healthcare & Dental",
-    tags: ["UI/UX Design", "Web Development", "Copywriting"],
-    coverImage: "/images/projects/dental-clinic/cover.jpg",
+    tags: ["UI/UX Design", "Landing Page Design", "Next.js Development", "Responsive Design"],
+    coverImage: "https://res.cloudinary.com/dvpxgx5gr/image/upload/v1782041556/Image002_x08tku.png",
     accentColor: "#06B6D4",
     accentClass: "text-cyan-400",
     accentBgClass: "bg-cyan-500/10",
     accentBorderClass: "border-cyan-500/20",
-    year: "2024",
+    year: "2026",
     problem:
-      "Dental anxiety is real — and BrightSmile's clinical, intimidating old site was making it worse. They needed a presence that felt warm and reassuring while still conveying expertise.",
+      "BrightSmile Dental had excellent practitioners and a growing reputation — but no website that reflected it. Patients researching dental care online were landing on a dated, generic page that gave them no reason to stay, no clear picture of the treatments available, and no obvious next step to book.",
     solution:
-      "Soft visuals, friendly copy, transparent pricing, and a dead-simple appointment booking flow. We also added a 'New Patient' journey page to hand-hold first-timers from landing to booked.",
+      "We designed a modern, light-filled dental website built around one goal: turning hesitant browsers into confident enquiries. Every section — from the hero to the treatment showcase to the contact form — was crafted to reduce patient anxiety, communicate expertise, and make taking the next step feel easy and natural.",
     features: [
       {
-        title: "New Patient Journey",
+        title: "Confidence-Building Hero",
         description:
-          "A dedicated page walking nervous first-time patients through exactly what to expect, step by step.",
+          "A welcoming first impression with clear, reassuring messaging, prominent calls-to-action, and imagery that makes patients feel safe and in good hands from the first second.",
       },
       {
-        title: "Transparent Pricing Pages",
+        title: "Structured Treatment Showcase",
         description:
-          "Clear, upfront pricing for all treatments — building trust and reducing price-anxiety calls.",
+          "A clean, scannable service section that helps patients quickly understand what's available — from routine check-ups to cosmetic and restorative treatments.",
       },
       {
-        title: "Before & After Gallery",
+        title: "Trust Signal Architecture",
         description:
-          "Tasteful, consent-managed treatment results gallery that demonstrates expertise and drives enquiries.",
+          "Certifications, patient testimonials, and team credentials are woven throughout the page to answer patient doubts before they arise.",
       },
       {
-        title: "Emergency Appointment CTA",
+        title: "Conversion-Optimised Layout",
         description:
-          "Persistent 'Emergency Appointment' button across the site for urgent toothache cases.",
+          "Strategic placement of contact sections and CTAs throughout the page ensures every visitor has a clear, low-friction path to booking an appointment.",
       },
     ],
     results: [
-      { metric: "2.4×", label: "Increase in new patient bookings" },
-      { metric: "55%", label: "Fewer 'how much does it cost?' calls" },
-      { metric: "4.8★", label: "Post-launch Google rating" },
-      { metric: "82%", label: "New patient page completion rate" },
+      { metric: "100%", label: "Fully responsive across all devices" },
+      { metric: "90+", label: "Lighthouse performance score" },
+      { metric: "4", label: "High-converting patient journey sections" },
+      { metric: "<2s", label: "Page load time on mobile" },
     ],
-    services: ["UX Strategy", "UI Design", "Web Development", "Brand Copywriting"],
-    liveUrl: "#",
-  },
-  {
-    id: "4",
-    slug: "personal-trainer",
-    title: "Coach Elevate — Online Coaching",
-    tagline:
-      "A personal brand website that positions an online coach as the go-to expert and fills their programme roster.",
-    category: "Online Coaching",
-    tags: ["Personal Brand", "Web Design", "Lead Generation"],
-    coverImage: "/images/projects/personal-trainer/cover.jpg",
-    accentColor: "#A78BFA",
-    accentClass: "text-violet-400",
-    accentBgClass: "bg-violet-500/10",
-    accentBorderClass: "border-violet-500/20",
-    year: "2025",
-    problem:
-      "The coach had a loyal Instagram following but no owned platform. DMs were chaotic, programme enquiries were getting lost, and there was no way to scale beyond 1:1 calls.",
-    solution:
-      "We built a personal brand hub — part sales page, part trust-builder, part lead machine — with a programme sales flow, free lead magnet funnel, and testimonial engine that does the selling 24/7.",
-    features: [
-      {
-        title: "Programme Sales Pages",
-        description:
-          "High-converting landing pages for each coaching programme with embedded payment via Stripe.",
-      },
-      {
-        title: "Lead Magnet Funnel",
-        description:
-          "Free PDF/video opt-in funnel that builds the email list while prospects warm up to the paid offer.",
-      },
-      {
-        title: "Video Testimonial Wall",
-        description:
-          "Auto-rotating wall of video testimonials from past clients — the most powerful social proof available.",
-      },
-      {
-        title: "Application Form Flow",
-        description:
-          "Qualification form so the coach only speaks to serious, right-fit prospects — saving 5+ hrs/week.",
-      },
+    services: [
+      "UI/UX Design",
+      "Landing Page Design",
+      "Next.js Development",
+      "Responsive Development",
     ],
-    results: [
-      { metric: "18", label: "Clients enrolled in first 30 days" },
-      { metric: "3×", label: "Email list growth in 90 days" },
-      { metric: "£0", label: "Ad spend needed at launch" },
-      { metric: "6 hrs", label: "Saved per week on manual DMs" },
-    ],
-    services: ["Personal Branding", "UI/UX Design", "Funnel Development", "Stripe Integration"],
-    liveUrl: "#",
-  },
-  {
-    id: "5",
-    slug: "wellness-spa",
-    title: "Serenity — Wellness & Spa",
-    tagline:
-      "A luxurious digital sanctuary for a premium spa that elevates brand perception and drives treatment bookings.",
-    category: "Wellness & Beauty",
-    tags: ["Luxury Design", "Web Development", "Booking System"],
-    coverImage: "/images/projects/wellness-spa/cover.jpg",
-    accentColor: "#F59E0B",
-    accentClass: "text-amber-400",
-    accentBgClass: "bg-amber-500/10",
-    accentBorderClass: "border-amber-500/20",
-    year: "2025",
-    problem:
-      "Serenity charged premium prices but their website looked budget. The disconnect was killing conversions — visitors couldn't reconcile the cheap digital experience with a £150+ treatment.",
-    solution:
-      "We created a website as luxurious as the spa itself — rich textures, slow purposeful animations, editorial photography layouts, and a seamless multi-treatment booking system that matches the in-spa experience.",
-    features: [
-      {
-        title: "Editorial Photography Layout",
-        description:
-          "Full-bleed imagery with layered text creates a magazine-quality feel that justifies premium pricing.",
-      },
-      {
-        title: "Treatment Menu & Booking",
-        description:
-          "Browse all treatments with detailed descriptions, durations, and direct online booking with therapist selection.",
-      },
-      {
-        title: "Gift Voucher Store",
-        description:
-          "Fully integrated digital gift voucher sales — a top revenue stream with zero staff involvement.",
-      },
-      {
-        title: "Membership Programme Page",
-        description:
-          "Dedicated page for their monthly membership with automatic recurring payment setup.",
-      },
-    ],
-    results: [
-      { metric: "80%", label: "Increase in advance bookings" },
-      { metric: "£8k", label: "Gift vouchers sold in December" },
-      { metric: "12", label: "New membership sign-ups in month one" },
-      { metric: "4.97★", label: "Client satisfaction score" },
-    ],
-    services: ["Luxury UI Design", "Next.js Development", "Booking Integration", "Gift Voucher System"],
-    liveUrl: "#",
+    liveUrl: "https://smailecraftdental.vercel.app/",
   },
 ];
 

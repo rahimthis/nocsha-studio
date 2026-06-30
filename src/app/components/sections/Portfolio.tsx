@@ -82,41 +82,44 @@ export default function Portfolio() {
       // }}
       />
 
-      <div className="relative mx-auto max-w-7xl">
+      <div className="relative mx-auto max-w-7xl px-3 lg:px-4">
+
 
         {/* ── Section header ──────────────────────────────────── */}
-        {/* <div ref={headerRef} className="mb-20">
-          <motion.span
-            initial={{ opacity: 0, x: -14 }}
-            animate={headerInView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.45 }}
-            className="mb-4 inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-600"
+        <div className="text-center ">
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="inline-flex items-center gap-2 bg-[#F5C200]/12 border border-[#F5C200]/30 px-4 py-1.5 rounded-full mb-5"
           >
-            <span className="h-px w-8 bg-zinc-700" />
-            Selected Work
-          </motion.span>
+            <span className="w-1.5 h-1.5 rounded-full bg-[#F5C200] animate-pulse" />
+            <span className="text-sm font-semibold text-white">
+              Selected Work
+            </span>
+          </motion.div>
 
           <motion.h2
-            initial={{ opacity: 0, y: 28 }}
-            animate={headerInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.65, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-            className="mb-5 text-[clamp(2rem,4.5vw,3.5rem)] font-extrabold leading-[1.08] tracking-[-0.035em] text-zinc-50"
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.1, duration: 0.5 }}
+            className="text-5xl lg:text-6xl font-bold text-white leading-[1.08] tracking-tight"
           >
-            Projects that drive
-            <br />
-            <span className="text-zinc-500">real results</span>
+           Building Growth Through{" "} <br className="hidden md:block" />
+            <span className="text-[#F5C200]">Design & Development</span>
           </motion.h2>
 
           <motion.p
             initial={{ opacity: 0, y: 18 }}
             animate={headerInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.18 }}
-            className="max-w-[460px] text-base leading-[1.75] text-zinc-500"
+            className="max-w-[460px] text-base text-zinc-500 mx-auto mt-6"
           >
-            Every project solves a real business problem — more bookings, more
-            clients, more revenue.
+            A look at the websites and booking systems behind every clinic and
+            studio I've worked with.
           </motion.p>
-        </div> */}
+        </div>
 
         {/* ── Project card rows ───────────────────────────────── */}
         <div className="flex flex-col gap-4">
@@ -146,27 +149,22 @@ function HeroCard({ project }: { project: Project }) {
   return (
     <Link
       href={`/${project.slug}`}
-      className="group block overflow-hidden "
+      className="group block overflow-hidden  border  border-[#F5C200]/40 hover:border-[#F5C200] bg-zinc-900/50 backdrop-blur-sm transition-all duration-300 hover:shadow-2xl  "
     >
       {/* ── Image area ── */}
       <div
-        className="relative  w-full overflow-hidden"
+        className="relative  w-full overflow-hidden "
         style={{ backgroundColor: `${project.accentColor}14` }}
       >
         {/* Atmospheric glow */}
-        {/* <div
-          className="pointer-events-none absolute inset-0"
-          style={{
-            background: `radial-gradient(ellipse at 58% 35%, ${project.accentColor}30 0%, transparent 62%)`,
-          }}
-        /> */}
+       
 
-        <div className="relative h-[83vh] w-full">
+        <div className="relative h-[42vh] md:h-[55vh] lg:h-[83vh] w-full">
           <Image
             src={project.coverImage}
             alt={project.title}
             fill
-            className="object-cover"
+            className="object-cover scale-103 object-[60%_0%] lg:object-center"
           />
         </div>
 
@@ -219,7 +217,7 @@ function HeroCard({ project }: { project: Project }) {
       </div>
 
       {/* ── Meta ── */}
-      <div className="flex flex-col gap-4  py-6 sm:flex-row sm:items-end sm:justify-between">
+      <div className="flex flex-col gap-4 px-6  py-6  items-start lg:flex-row ">
         <div className="min-w-0">
           <h3 className="mb-2 text-[1.375rem] font-bold leading-tight tracking-[-0.02em] text-zinc-50 transition-colors duration-200 group-hover:text-white">
             {project.title}
@@ -249,26 +247,29 @@ function PairCard({ project }: { project: Project }) {
   return (
     <Link
       href={`/${project.slug}`}
-      className="group block overflow-hidden rounded-2xl border border-zinc-800/70 bg-zinc-900/50 backdrop-blur-sm transition-all duration-300 hover:border-zinc-700 hover:shadow-2xl"
+      className="group block overflow-hidden  border  border-[#F5C200]/40  bg-zinc-900/50 backdrop-blur-sm transition-all duration-300 hover:border-[#F5C200] hover:shadow-2xl"
     >
       {/* ── Image ── */}
       <div
         className="relative aspect-[4/3] w-full overflow-hidden"
         style={{ backgroundColor: `${project.accentColor}12` }}
       >
-        <div
-          className="pointer-events-none absolute inset-0"
-          style={{
-            background: `radial-gradient(ellipse at 50% 28%, ${project.accentColor}28 0%, transparent 65%)`,
-          }}
-        />
-        <div
+        
+        <div className="relative w-full h-full  scale-[1.3]">
+          <Image
+            src={project.coverImage}
+            alt={project.title}
+            fill
+            className="object-cover  object-bottom"
+          />
+        </div>
+        {/* <div
           className="absolute inset-0 transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           style={{
             background: `linear-gradient(130deg, ${project.accentColor}0d 0%, ${project.accentColor}1e 50%, #0a0a0a 100%)`,
           }}
-        />
-        <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/8" />
+        /> */}
+        {/* <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/8" /> */}
 
         {/* Year pill */}
         <span className="absolute left-4 top-4 rounded-full border border-white/[0.08] bg-black/40 px-2.5 py-0.5 text-[11px] font-medium text-white/50 backdrop-blur-md">

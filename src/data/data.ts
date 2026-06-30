@@ -3,72 +3,52 @@ export type Service = {
   title: string;
   description: string;
   iconName: string;
-  benefits: string[];
 };
 
 export const SERVICES: Service[] = [
   {
-    id: 'web-dev',
-    title: 'Website Development',
-    description: 'Modern, professional, lightning-fast websites engineered specifically for medical clinics and fitness brands.',
-    iconName: 'Code',
-    benefits: [
-      'Built with modern React & Tailwind CSS',
-      'Core Web Vitals scores optimized (95%+)',
-      'Mobile-first responsive architecture',
-      'Built-in local SEO schema markup',
-    ],
+    id: "ui-ux",
+    title: "UI/UX Design",
+    description:
+      "Beautiful, user-focused interfaces designed to improve engagement and deliver exceptional digital experiences.",
+    iconName: "Palette",
   },
   {
-    id: 'web-redesign',
-    title: 'Website Redesign',
-    description: 'Convert outdated, sluggish websites into premium, high-converting digital storefronts that patients & members love.',
-    iconName: 'Layers',
-    benefits: [
-      'Analyze traffic leakages',
-      'Modern typography & fresh color schemes',
-      'Intuitive user journey layouts',
-      'Conversion rate optimization (CRO)',
-    ],
+    id: "web-design-dev",
+    title: "Web Design & Development",
+    description:
+      "Custom responsive websites built with modern technologies for speed, performance, and scalability.",
+    iconName: "Code",
   },
   {
-    id: 'booking-setup',
-    title: 'Booking System Integration',
-    description: 'Smooth, automated online appointment & consultation scheduling systems that run autonomously 24/7.',
-    iconName: 'CalendarRange',
-    benefits: [
-      'No-show reduction with SMS/email reminders',
-      'Synchronizes with Google, Outlook & Apple calendars',
-      'Custom triage questions for patients',
-      'Staff and room scheduling workflows',
-    ],
+    id: "website-redesign",
+    title: "Website Redesign",
+    description:
+      "Transform outdated websites into modern, high-converting experiences with improved performance.",
+    iconName: "RefreshCw",
   },
   {
-    id: 'landing-pages',
-    title: 'Landing Pages & Lead Gen',
-    description: 'Conversion-optimized landing pages designed to maximize the ROI of Google Ads and Facebook/Instagram ads.',
-    iconName: 'Target',
-    benefits: [
-      'Single psychological flow targeting bookings',
-      'Fast loader (under 1 second loading times)',
-      'High-trust testimonials & trust badges',
-      'Direct WhatsApp & Call triggers',
-    ],
+    id: "webflow",
+    title: "Webflow Development",
+    description:
+      "Professional Webflow websites with pixel-perfect design, CMS setup, and smooth animations.",
+    iconName: "LayoutTemplate",
   },
   {
-    id: 'speed-opt',
-    title: 'Speed Optimization',
-    description: 'Optimize existing slow-loading sites to prevent patient loss, improve Google SEO rankings, and lift conversions.',
-    iconName: 'Zap',
-    benefits: [
-      'Image optimization & modern formats (WebP)',
-      'Javascript heavy bundle cleanup',
-      'Caching & global CDN routing solutions',
-      'Improved search ranking and PPC cost reduction',
-    ],
+    id: "wix",
+    title: "Wix Development",
+    description:
+      "Build and customize powerful Wix websites that are easy to manage and optimized for growth.",
+    iconName: "MonitorSmartphone",
+  },
+  {
+    id: "booking",
+    title: "Booking Integration",
+    description:
+      "Integrate online booking systems, appointment scheduling, and automated customer workflows.",
+    iconName: "CalendarRange",
   },
 ];
-
 
 export const faqs = [
   {

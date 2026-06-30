@@ -56,10 +56,10 @@ export default function WhyMe() {
       <div className="absolute top-0 right-0 w-[500px] h-[400px] bg-[#F5C200] opacity-[0.06] blur-[120px] rounded-full pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-[500px] h-[400px] bg-[#F5C200] opacity-[0.06] blur-[120px] rounded-full pointer-events-none" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-0">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 lg:px-3">
 
         {/* ── Header ── */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center mx-auto mb-16">
           <motion.div
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -67,7 +67,7 @@ export default function WhyMe() {
             className="inline-flex items-center gap-2 bg-[#F5C200]/12 border border-[#F5C200]/30 px-4 py-1.5 rounded-full mb-5"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-[#F5C200] animate-pulse" />
-            <span className="text-[13px] font-semibold text-[#131929]">
+            <span className="text-sm font-semibold text-[#131929]">
               Why Work With Me
             </span>
           </motion.div>
@@ -77,20 +77,16 @@ export default function WhyMe() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1, duration: 0.5 }}
-            className="text-[36px] md:text-[44px] font-bold text-[#131929] leading-[1.1] tracking-tight mb-4"
+            className="text-5xl lg:text-6xl font-bold text-[#131929] leading-[1.1] tracking-tight mb-4"
           >
-            Built different.
-            <br />
-            <span className="relative inline-block">
-              Results
-              <svg className="absolute -bottom-1 left-0 w-full" viewBox="0 0 200 8" fill="none">
-                <path d="M1 5 Q50 1 100 5 Q150 9 199 5" stroke="#F5C200" strokeWidth="2.5" strokeLinecap="round" opacity="0.5" />
-              </svg>
-            </span>{" "}
-            <span className="text-[#F5C200]">you can measure.</span>
+
+            Why Choose
+
+
+            <span className="text-[#F5C200]"> Nocsha Studio           </span>
           </motion.h2>
 
-          <motion.p
+          {/* <motion.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
@@ -99,7 +95,7 @@ export default function WhyMe() {
           >
             We focus strictly on medical and fitness businesses — we understand
             patient anxieties, class timetables, and booking CRMs.
-          </motion.p>
+          </motion.p> */}
         </div>
 
         {/* ── Bento grid — Services card style ── */}
@@ -148,7 +144,7 @@ export default function WhyMe() {
                   <span className="text-[44px] font-black text-[#131929] group-hover:text-[#F5C200] leading-none tracking-tight transition-colors duration-300">
                     {f.stat}
                   </span>
-                  <span className="text-[13px] text-[#131929]/35 font-semibold mb-1.5">
+                  <span className="text-sm text-[#131929]/35 font-semibold mb-1.5">
                     {f.statLabel}
                   </span>
                 </div>

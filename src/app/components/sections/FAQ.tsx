@@ -30,17 +30,18 @@ export default function FAQ() {
 
       <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-[#F5C200] opacity-[0.05] blur-[120px] rounded-full pointer-events-none" />
 
-      <div className="relative z-10 max-w-7xl mx-auto ">
-        <div className="grid lg:grid-cols-[1fr_1fr] ">
+      <div className="relative z-10 max-w-7xl mx-auto px-3 lg:px-4">
+        <div className="grid lg:grid-cols-[1fr_1fr]">
+
           {/* LEFT SIDE */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="lg:sticky lg:top-28"
+            className="flex flex-col text-left mb-10 lg:mb-0 lg:sticky lg:top-28"
           >
-            <div className="inline-flex items-center gap-2 bg-[#F5C200]/12 border border-[#F5C200]/30 px-4 py-1.5 rounded-full mb-6">
+            <div className="inline-flex items-center gap-2 bg-[#F5C200]/12 border border-[#F5C200]/30 px-4 py-1.5 rounded-full mb-6 w-fit">
               <span className="w-1.5 h-1.5 rounded-full bg-[#F5C200] animate-pulse" />
               <span className="text-[13px] font-semibold text-[#131929]">
                 Frequently Asked Questions
@@ -60,24 +61,16 @@ export default function FAQ() {
 
             <div className="space-y-4 mb-10">
               <div className="flex items-center gap-3">
-                <div className="w-2 h-2 rounded-full bg-[#F5C200]" />
-                <span className="text-[#131929]/70 font-medium">
-                  Fast communication
-                </span>
+                <div className="w-2 h-2 rounded-full bg-[#F5C200] shrink-0" />
+                <span className="text-[#131929]/70 font-medium">Fast communication</span>
               </div>
-
               <div className="flex items-center gap-3">
-                <div className="w-2 h-2 rounded-full bg-[#F5C200]" />
-                <span className="text-[#131929]/70 font-medium">
-                  Clear project pricing
-                </span>
+                <div className="w-2 h-2 rounded-full bg-[#F5C200] shrink-0" />
+                <span className="text-[#131929]/70 font-medium">Clear project pricing</span>
               </div>
-
               <div className="flex items-center gap-3">
-                <div className="w-2 h-2 rounded-full bg-[#F5C200]" />
-                <span className="text-[#131929]/70 font-medium">
-                  Ongoing support available
-                </span>
+                <div className="w-2 h-2 rounded-full bg-[#F5C200] shrink-0" />
+                <span className="text-[#131929]/70 font-medium">Ongoing support available</span>
               </div>
             </div>
 
@@ -99,14 +92,10 @@ export default function FAQ() {
                   initial={{ opacity: 0, y: 12 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
-                  transition={{
-                    delay: i * 0.05,
-                    duration: 0.4,
-                  }}
-                  className={`rounded-2xl border transition-all duration-300 overflow-hidden
-              ${isOpen
-                      ? "bg-white border-[#F5C200]/40 shadow-[0_8px_32px_rgba(19,25,41,0.08)]"
-                      : "bg-white border-[#131929]/07 hover:border-[#131929]/15 hover:shadow-sm"
+                  transition={{ delay: i * 0.05, duration: 0.4 }}
+                  className={`rounded-2xl border transition-all duration-300 overflow-hidden ${isOpen
+                      ? "bg-white border-[#F5C200] shadow-[0_8px_32px_rgba(19,25,41,0.08)]"
+                      : "bg-white border-gray-200 hover:shadow-sm"
                     }`}
                 >
                   <button
@@ -116,7 +105,7 @@ export default function FAQ() {
                     <span
                       className={`text-[13px] font-black tabular-nums shrink-0 transition-colors duration-200 ${isOpen
                           ? "text-[#F5C200]"
-                          : "text-[#131929]/20 group-hover:text-[#131929]/40"
+                          : "text-[#131929]/20 group-hover:text-[#F5C200]"
                         }`}
                     >
                       {String(i + 1).padStart(2, "0")}
@@ -134,39 +123,23 @@ export default function FAQ() {
                     <motion.span
                       animate={
                         isOpen
-                          ? {
-                            backgroundColor: "#131929",
-                            borderColor: "#131929",
-                          }
-                          : {
-                            backgroundColor: "rgba(255,255,255,0)",
-                            borderColor: "rgba(19,25,41,0.15)",
-                          }
+                          ? { backgroundColor: "#131929", borderColor: "#131929" }
+                          : { backgroundColor: "rgba(255,255,255,0)", borderColor: "rgba(19,25,41,0.15)" }
                       }
                       transition={{ duration: 0.25 }}
                       className="shrink-0 w-8 h-8 rounded-full flex items-center justify-center border relative overflow-hidden"
                     >
                       <motion.span
-                        animate={{
-                          backgroundColor: isOpen
-                            ? "#F5C200"
-                            : "rgba(19,25,41,0.45)",
-                        }}
-                        className="absolute w-3.5 h-[1.5px] rounded-full"
+                        animate={{ backgroundColor: isOpen ? "#F5C200" : "rgba(19,25,41,0.45)" }}
+                        className="absolute w-3.5 h-[2px] rounded-full"
                       />
-
                       <motion.span
                         animate={{
                           scaleY: isOpen ? 0 : 1,
-                          backgroundColor: isOpen
-                            ? "#F5C200"
-                            : "rgba(19,25,41,0.45)",
+                          backgroundColor: isOpen ? "#F5C200" : "rgba(19,25,41,0.45)",
                         }}
-                        transition={{
-                          duration: 0.25,
-                          ease: "easeInOut",
-                        }}
-                        className="absolute w-[1.5px] h-3.5 rounded-full"
+                        transition={{ duration: 0.25, ease: "easeInOut" }}
+                        className="absolute w-[2px] h-3.5 rounded-full"
                       />
                     </motion.span>
                   </button>
@@ -177,10 +150,7 @@ export default function FAQ() {
                         initial={{ height: 0, opacity: 0 }}
                         animate={{ height: "auto", opacity: 1 }}
                         exit={{ height: 0, opacity: 0 }}
-                        transition={{
-                          duration: 0.3,
-                          ease: "easeInOut",
-                        }}
+                        transition={{ duration: 0.3, ease: "easeInOut" }}
                         className="overflow-hidden"
                       >
                         <p className="px-6 pb-6 text-[14px] text-[#131929]/55 leading-relaxed pl-[72px]">
@@ -193,6 +163,7 @@ export default function FAQ() {
               );
             })}
           </div>
+
         </div>
       </div>
     </section>
