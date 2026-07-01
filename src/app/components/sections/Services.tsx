@@ -39,6 +39,10 @@ const fadeUp = {
   }),
 };
 
+function scrollToContact() {
+  document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+}
+
 export default function Services() {
   return (
     <section
@@ -117,6 +121,8 @@ export default function Services() {
                 whileInView="visible"
                 viewport={{ once: true }}
                 variants={fadeUp}
+                onClick={scrollToContact}          
+
                 className="group relative rounded-3xl border border-[#F5C200]/40 bg-white p-8 transition-all duration-300 hover:-translate-y-2 hover:border-[#F5C200] hover:shadow-[0_25px_60px_rgba(0,0,0,.08)]"
               >
 

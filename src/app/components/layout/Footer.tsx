@@ -7,6 +7,7 @@ import { ArrowUpRight, Mail, MapPin } from "lucide-react";
 import { FaXTwitter, FaYoutube, FaSquareFacebook } from "react-icons/fa6";
 import { FiInstagram, FiLinkedin, FiDribbble, } from "react-icons/fi";
 import Button from "../ui/Button";
+import BookCallButton from "../ui/BookCallButton";
 
 // ─── Data ─────────────────────────────────────────────────────────────────
 
@@ -122,13 +123,8 @@ export default function Footer() {
             </div>
 
             <div className="flex flex-col gap-3 sm:flex-row">
-              <Button href="#contact" label="Get Started" variant="primary" />
-              <Button
-                label="Say Hello"
-                href="https://mail.google.com/mail/?view=cm&fs=1&to=nocsha0@gmail.com&su=Project%20Inquiry"
-                target="_blank"
-                variant="outline"
-              />
+              <Button href="#contact" label="Get Started" variant="outline" />
+            <BookCallButton variant="primary" label="Book a Call" />  
             </div>
           </motion.div>
         </div>

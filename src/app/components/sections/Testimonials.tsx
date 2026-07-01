@@ -310,45 +310,6 @@ export default function TestimonialSection() {
           ))}
         </motion.div>
 
-        {/* Preview row */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          animate={visible ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.55, delay: 0.25 }}
-          className="mt-8 hidden grid-cols-2 gap-4 md:grid"
-        >
-          {[-1, 1].map((offset) => {
-            const preview = testimonials[(index + offset + total) % total];
-            return (
-              <button
-                key={offset}
-                onClick={() => go(offset as 1 | -1)}
-                className="group flex items-center gap-4 rounded-2xl border border-zinc-200 bg-white px-5 py-4 text-left shadow-sm transition-all duration-200 hover:border-zinc-300 hover:shadow"
-              >
-                <div
-                  className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full text-xs font-bold"
-                  style={{
-                    background: `${preview.accentColor}16`,
-                    border: `1.5px solid ${preview.accentColor}30`,
-                    color: preview.accentColor,
-                  }}
-                >
-                  {preview.avatar}
-                </div>
-                <div className="min-w-0 flex-1">
-                  <p className="truncate text-sm font-semibold text-zinc-700 group-hover:text-zinc-900">
-                    {preview.name}
-                  </p>
-                  <p className="truncate text-xs text-zinc-400">{preview.company}</p>
-                </div>
-                <div className="flex-shrink-0 text-zinc-300 group-hover:text-zinc-500">
-                  {offset === -1 ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
-                </div>
-              </button>
-            );
-          })}
-        </motion.div>
-
       </div>
     </section>
   );

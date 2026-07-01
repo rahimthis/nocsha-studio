@@ -3,8 +3,7 @@
 import { motion } from "framer-motion";
 import { Calendar, Layers, Code, Rocket } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
-import Button from "../ui/Button";
+import BookCallButton from "../ui/BookCallButton";
 
 
 const steps = [
@@ -194,7 +193,7 @@ export default function Process() {
               <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </Link> */}
-          <Button href="#portfolio" label="Book Strategy Call" variant="secondary" />
+           <BookCallButton variant="secondary" label="Book a Call" />
         </motion.div>
 
       </div>

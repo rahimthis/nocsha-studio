@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Button from "@/app/components/ui/Button";
 import { faqs } from "@/data/data";
+import BookCallButton from "../ui/BookCallButton";
 
 
 export default function FAQ() {
@@ -74,11 +75,7 @@ export default function FAQ() {
               </div>
             </div>
 
-            <Button
-              href="#contact"
-              label="Book Strategy Call"
-              variant="primary"
-            />
+             <BookCallButton variant="primary" label="Book a Call" />
           </motion.div>
 
           {/* RIGHT SIDE FAQS */}

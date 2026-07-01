@@ -4,7 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import Button from "../ui/Button";
+import BookCallButton from "../ui/BookCallButton";
 
 const navLinks = [
     { label: "Services", href: "#services" },
@@ -107,7 +107,7 @@ export default function Navbar() {
                     }
                 `}
             >
-                <div className={ ` px-5 lg:px-10 `}>
+                <div className={` px-5 lg:px-10 `}>
                     <div className="flex items-center justify-between h-16 md:h-18">
 
                         {/* Logo */}
@@ -186,7 +186,10 @@ export default function Navbar() {
                                 </svg>
                             </Link> */}
 
-                            {scrolled ? <Button href="#portfolio" label="Book a Call" variant="secondary" /> : <Button href="#portfolio" label="Book a Call" variant="primary" />}
+                            {scrolled
+                                ? <BookCallButton variant="secondary" label="Book a Call" />
+                                : <BookCallButton variant="primary" label="Book a Call" />
+                            }
                             {/* <Button href="#portfolio" label="Get Started" variant="secondary" /> */}
                         </motion.div>
 

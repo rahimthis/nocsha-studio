@@ -117,7 +117,7 @@ export default function Button({
     },
 
     outline: {
-      wrapper: "border border-[#131929]/25 bg-transparent text-[#131929]",
+      wrapper: "border-2 border-[#F5C200]/25 bg-transparent text-[#131929]",
       overlay: "bg-[#131929]",
       text: "group-hover:text-white",
     },

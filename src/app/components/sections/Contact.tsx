@@ -120,7 +120,7 @@ export default function Contact() {
                 </div>
 
                 {/* Headline */}
-                <h2 className="text-5xl lg:text-6xl font-bold text-[#131929] leading-[1.08] tracking-tight mb-5">
+                <h2 className="text-4xl lg:text-5xl font-bold text-[#131929] leading-[1.08] tracking-tight mb-5">
                   Have a project
                   idea in mind?
                   {" "}
