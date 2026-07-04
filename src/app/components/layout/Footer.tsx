@@ -168,9 +168,10 @@ export default function Footer() {
               {socials.map(({ icon: Icon, href, label }) => (
                 <a
                   key={label}
+                  target="_blank"
                   href={href}
                   aria-label={label}
-                  className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#131929]/12 bg-white text-[#131929]/50 shadow-sm transition-all duration-200 hover:border-[#F5C200]/50 hover:bg-[#F5C200]/8 hover:text-[#131929]"
+                  className="flex h-9  w-9 items-center justify-center rounded-lg border border-[#131929]/12 bg-white text-[#131929]/50 shadow-sm transition-all duration-200 hover:border-[#F5C200]/50 hover:bg-[#F5C200]/8 hover:text-[#131929]"
                 >
                   <Icon size={15} />
                 </a>
